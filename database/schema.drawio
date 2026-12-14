@@ -1,0 +1,65 @@
+<mxfile host="65bd71144e">
+    <diagram id="schema-logique" name="Schema logique">
+        <mxGraphModel dx="1000" dy="800" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="2000" pageHeight="1000" math="0" shadow="0">
+            <root>
+                <mxCell id="0"/>
+                <mxCell id="1" parent="0"/>
+                <mxCell id="title" parent="1" style="text;html=1;align=left;verticalAlign=middle;whiteSpace=wrap;rounded=0;fontSize=22;fontStyle=1;fontColor=#263238;" value="Modele conceptuel de donnees (MCD) dessine" vertex="1">
+                    <mxGeometry height="40" width="900" x="40" y="25" as="geometry"/>
+                </mxCell>
+                <mxCell id="livreur" parent="1" style="rounded=0;whiteSpace=wrap;html=1;align=left;verticalAlign=top;spacingLeft=10;spacingTop=8;fontSize=13;fillColor=#d5e8d4;strokeColor=#82b366;" value="&lt;b&gt;LIVREUR&lt;/b&gt;&lt;hr&gt;&lt;b&gt;PK&lt;/b&gt; id_livreur&lt;br&gt;nom&lt;br&gt;telephone" vertex="1">
+                    <mxGeometry height="140" width="210" x="950" y="95" as="geometry"/>
+                </mxCell>
+                <mxCell id="moto" parent="1" style="rounded=0;whiteSpace=wrap;html=1;align=left;verticalAlign=top;spacingLeft=10;spacingTop=8;fillColor=#d5e8d4;strokeColor=#82b366;fontSize=13;" value="&lt;b&gt;MOTO&lt;/b&gt;&lt;hr&gt;&lt;b&gt;PK&lt;/b&gt; id_moto&lt;br&gt;immatriculation (unique)&lt;br&gt;marque&lt;br&gt;modele" vertex="1">
+                    <mxGeometry height="155" width="210" x="1380" y="360" as="geometry"/>
+                </mxCell>
+                <mxCell id="depot" parent="1" style="rounded=0;whiteSpace=wrap;html=1;align=left;verticalAlign=top;spacingLeft=10;spacingTop=8;fillColor=#dae8fc;strokeColor=#6c8ebf;fontSize=13;" value="&lt;b&gt;DEPOT&lt;/b&gt;&lt;hr&gt;&lt;b&gt;PK&lt;/b&gt; id_depo&lt;span style=&quot;background-color: transparent; color: light-dark(#000000, var(--ge-light-color, #ffffff));&quot;&gt;t&lt;/span&gt;&lt;div&gt;&lt;br&gt;&lt;div&gt;nom&lt;br&gt;adresse&lt;/div&gt;&lt;/div&gt;" vertex="1">
+                    <mxGeometry height="140" width="210" x="450" y="270" as="geometry"/>
+                </mxCell>
+                <mxCell id="zone" parent="1" style="rounded=0;whiteSpace=wrap;html=1;align=left;verticalAlign=top;spacingLeft=10;spacingTop=8;fillColor=#dae8fc;strokeColor=#6c8ebf;fontSize=13;" value="&lt;b&gt;ZONE&lt;/b&gt;&lt;hr&gt;&lt;b&gt;PK&lt;/b&gt; id_zone&lt;br&gt;nom" vertex="1">
+                    <mxGeometry height="125" width="210" x="950" y="700" as="geometry"/>
+                </mxCell>
+                <mxCell id="tournee" parent="1" style="rounded=0;whiteSpace=wrap;html=1;align=left;verticalAlign=top;spacingLeft=10;spacingTop=8;fillColor=#fff2cc;strokeColor=#d6b656;fontSize=13;" value="&lt;b&gt;TOURNEE&lt;/b&gt;&lt;hr&gt;&lt;b&gt;PK&lt;/b&gt; id_tournee&lt;div&gt;&lt;br&gt;debut&lt;br&gt;fin&lt;br&gt;recette (&amp;gt;= 0)&lt;br&gt;cout_carburant (&amp;gt;= 0)&lt;br&gt;&lt;b&gt;FK&lt;/b&gt; id_livreur&lt;br&gt;&lt;b&gt;FK&lt;/b&gt; id_moto&lt;br&gt;&lt;b&gt;FK&lt;/b&gt; id_depot&lt;br&gt;&lt;b&gt;FK&lt;/b&gt; id_zone&lt;/div&gt;" vertex="1">
+                    <mxGeometry height="290" width="250" x="950" y="270" as="geometry"/>
+                </mxCell>
+                <mxCell id="distance" parent="1" style="rounded=0;whiteSpace=wrap;html=1;align=left;verticalAlign=top;spacingLeft=10;spacingTop=8;fillColor=#dae8fc;strokeColor=#6c8ebf;fontSize=13;" value="&lt;b&gt;DISTANCE_DEPOT_ZONE&lt;/b&gt;&lt;hr&gt;&lt;b&gt;PK, FK&lt;/b&gt; id_depot&lt;br&gt;&lt;b&gt;PK, FK&lt;/b&gt; id_zone&lt;br&gt;distance_km" vertex="1">
+                    <mxGeometry height="150" width="250" x="450" y="700" as="geometry"/>
+                </mxCell>
+                <mxCell id="panne" parent="1" style="rounded=0;whiteSpace=wrap;html=1;align=left;verticalAlign=top;spacingLeft=10;spacingTop=8;fillColor=#f8cecc;strokeColor=#b85450;fontSize=13;" value="&lt;b&gt;PANNE&lt;/b&gt;&lt;hr&gt;&lt;b&gt;PK&lt;/b&gt; id_panne&lt;br&gt;date_debut&lt;br&gt;date_fin&lt;br&gt;&lt;b&gt;FK&lt;/b&gt; id_moto" vertex="1">
+                    <mxGeometry height="165" width="230" x="1720" y="150" as="geometry"/>
+                </mxCell>
+                <mxCell id="parametre" parent="1" style="rounded=0;whiteSpace=wrap;html=1;align=left;verticalAlign=top;spacingLeft=10;spacingTop=8;fillColor=#e1d5e7;strokeColor=#9673a6;fontSize=13;" value="&lt;b&gt;PARAMETRE_SALAIRE&lt;/b&gt;&lt;hr&gt;&lt;br&gt;&lt;div&gt;&lt;b&gt;&lt;br&gt;&lt;/b&gt;&lt;/div&gt;&lt;div&gt;&lt;b&gt;PK&lt;/b&gt; id_parametre&lt;br&gt;date_debut_application&lt;br&gt;date_fin_application&lt;br&gt;versement_minimum&lt;br&gt;taux_si_minimum_atteint (25 %)&lt;br&gt;taux_sinon (8 %)&lt;br&gt;&lt;b&gt;FK&lt;/b&gt; id_moto&lt;/div&gt;" vertex="1">
+                    <mxGeometry height="205" width="290" x="1720" y="560" as="geometry"/>
+                </mxCell>
+                <mxCell id="rel_livreur_tournee" edge="1" parent="1" source="livreur" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#000000;strokeWidth=2;fontColor=#263238;labelBackgroundColor=#FFFFFF;fontSize=11;exitX=0.5;exitY=1;exitPerimeter=1;entryX=0.42;entryY=0;entryPerimeter=1;" target="tournee" value="1 livreur - 0..N tournees">
+                    <mxGeometry relative="1" as="geometry"/>
+                </mxCell>
+                <mxCell id="rel_moto_tournee" edge="1" parent="1" source="moto" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#000000;strokeWidth=2;fontColor=#263238;labelBackgroundColor=#FFFFFF;fontSize=11;exitX=0;exitY=0.5;exitPerimeter=1;entryX=1;entryY=0.58;entryPerimeter=1;" target="tournee" value="1 moto - 0..N tournees">
+                    <mxGeometry relative="1" as="geometry"/>
+                </mxCell>
+                <mxCell id="rel_depot_tournee" edge="1" parent="1" source="depot" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#000000;strokeWidth=2;fontColor=#263238;labelBackgroundColor=#FFFFFF;fontSize=11;exitX=1;exitY=0.5;exitPerimeter=1;entryX=0;entryY=0.5;entryPerimeter=1;" target="tournee" value="1 depot - 0..N tournees">
+                    <mxGeometry relative="1" as="geometry"/>
+                </mxCell>
+                <mxCell id="rel_zone_tournee" edge="1" parent="1" source="zone" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#000000;strokeWidth=2;fontColor=#263238;labelBackgroundColor=#FFFFFF;fontSize=11;exitX=0.5;exitY=0;exitPerimeter=1;entryX=0.42;entryY=1;entryPerimeter=1;" target="tournee" value="1 zone - 0..N tournees">
+                    <mxGeometry relative="1" as="geometry"/>
+                </mxCell>
+                <mxCell id="rel_depot_distance" edge="1" parent="1" source="depot" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#000000;strokeWidth=2;fontColor=#263238;labelBackgroundColor=#FFFFFF;fontSize=11;exitX=0.5;exitY=1;exitPerimeter=1;entryX=0.42;entryY=0;entryPerimeter=1;" target="distance" value="1 depot - 0..N distances">
+                    <mxGeometry relative="1" x="-0.0442" y="25" as="geometry">
+                        <mxPoint as="offset"/>
+                    </mxGeometry>
+                </mxCell>
+                <mxCell id="rel_zone_distance" edge="1" parent="1" source="zone" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#000000;strokeWidth=2;fontColor=#263238;labelBackgroundColor=#FFFFFF;fontSize=11;exitX=0;exitY=0.5;exitPerimeter=1;entryX=1;entryY=0.5;entryPerimeter=1;" target="distance" value="1 zone - 0..N distances">
+                    <mxGeometry relative="1" as="geometry"/>
+                </mxCell>
+                <mxCell id="rel_moto_panne" edge="1" parent="1" source="moto" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#000000;strokeWidth=2;fontColor=#263238;labelBackgroundColor=#FFFFFF;fontSize=11;exitX=0.5;exitY=0;exitPerimeter=1;entryX=0.5;entryY=1;entryPerimeter=1;" target="panne" value="1 moto - 0..N pannes">
+                    <mxGeometry relative="1" x="0.0108" y="50" as="geometry">
+                        <mxPoint y="-1" as="offset"/>
+                    </mxGeometry>
+                </mxCell>
+                <mxCell id="rel_moto_parametre" edge="1" parent="1" source="moto" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#000000;strokeWidth=2;fontColor=#263238;labelBackgroundColor=#FFFFFF;fontSize=11;exitX=1;exitY=0.9;exitPerimeter=1;entryX=0;entryY=0.35;entryPerimeter=1;" target="parametre" value="1 moto - 0..N parametres historiques">
+                    <mxGeometry relative="1" as="geometry"/>
+                </mxCell>
+            </root>
+        </mxGraphModel>
+    </diagram>
+</mxfile>
