@@ -29,8 +29,8 @@
 
 | Partie | Progression (cases cochées / total) |
 |---|---|
-| 0. Préparation | / 6 |
-| 1. Conception de la base | / 8 |
+| 0. Préparation | 4/ 6 |
+| 1. Conception de la base | 3 / 8 |
 | 2. Jeu de données de test | / 6 |
 | 3. Saisie des tournées | / 5 |
 | 4. Requêtes : bénéfices et rentabilité | / 6 |
@@ -47,10 +47,10 @@
 |---|---|---|---|---|
 | [ ] | Dépôt Git créé et partagé avec l'enseignant | | À faire | |
 | [x] | Projet Flight MVC installé (`composer install`) et page d'accueil affichée |ETU004987 | fait | |
-| [x] | Structure MVC en place (`controllers`, `models`, `views`, `config`) |ETU004987 | À faire | |
+| [x] | Structure MVC en place (`controllers`, `models`, `views`, `config`) |ETU004987 | fait | |
 | [ ] | Connexion à la base configurée et testée | | À faire | |
-| [x] | Répartition des tâches entre les deux membres du binôme | | fait | |
-| [ ] | Lecture complète du sujet et liste des questions au besoin | | À faire | |
+| [x] | Répartition des tâches entre les deux membres du binôme |ETU005059-ETU004987 | fait | |
+| [x] | Lecture complète du sujet et liste des questions au besoin |ETU005059-ETU004987 | fait | |
 
 ## 1. Conception de la base de données
 
@@ -58,11 +58,11 @@
 |---|---|---|---|---|
 | [x] | Règles de gestion listées (livreur change de moto d'un jour à l'autre, jamais en cours de tournée) |ETU004987 | fait | |
 | [x] | Modèle conceptuel de données (MCD) dessiné |ETU004987 | fait | |
-| [ ] | Modèle logique de données (MLD) rédigé | | À faire | |
-| [ ] | Tables de référence : motos, livreurs, dépôts, zones de livraison | | À faire | |
-| [ ] | Distance en km définie par couple (dépôt de départ, zone de livraison) | | À faire | |
-| [ ] | Table des tournées : début, fin, recette, carburant, moto, livreur, dépôt, zone | | À faire | |
-| [ ] | Table des pannes de moto (date de début, date de fin) | | À faire | |
+| [x] | Modèle logique de données (MLD) rédigé | ETU004987 | fait | |
+| [x] | Tables de référence : motos, livreurs, dépôts, zones de livraison |ETU005059 | fait| |
+| [ ] | Distance en km définie par couple (dépôt de départ, zone de livraison) | | A faire | |
+| [x] | Table des tournées : début, fin, recette, carburant, moto, livreur, dépôt, zone |ETU005059 | fait| |
+| [x] | Table des pannes de moto (date de début, date de fin) |ETU005059 | fait | |
 | [ ] | Paramètres du salaire : versement minimum par moto, pourcentages 25 % et 8 % (historisés) | | À faire | |
 
 Livrables de cette partie : schéma (image ou PDF) et script `create_tables.sql` dans le dépôt.
@@ -71,12 +71,12 @@ Livrables de cette partie : schéma (image ou PDF) et script `create_tables.sql`
 
 | ✔ | Tâche | Qui | Statut | Remarque |
 |---|---|---|---|---|
-| [ ] | Script `insert_data.sql` créé | | À faire | |
-| [ ] | Au moins 4 motos et 4 livreurs | | À faire | |
-| [ ] | Au moins 2 dépôts et 4 zones (ex : Analakely, Ivandry) avec distances | | À faire | |
-| [ ] | Tournées réparties sur au moins 2 mois, avec plusieurs tournées par jour | | À faire | |
-| [ ] | Cas particuliers présents : un livreur sur deux motos à deux jours différents | | À faire | |
-| [ ] | Pannes insérées, dont une qui chevauche deux mois | | À faire | |
+| [x] | Script `insert_data.sql` créé |ETU005059 | FAIT | |
+| [x] | Au moins 4 motos et 4 livreurs |ETU005059 |FAIT | |
+| [x] | Au moins 2 dépôts et 4 zones (ex : Analakely, Ivandry) avec distances |ETU005059 | fait | |
+| [x] | Tournées réparties sur au moins 2 mois, avec plusieurs tournées par jour |ETU005059 | FAIT | |
+| [x] | Cas particuliers présents : un livreur sur deux motos à deux jours différents |ETU005059 | FAIT | |
+| [x] | Pannes insérées, dont une qui chevauche deux mois |ETU005059 |FAIT| |
 
 ## 3. Saisie des tournées
 
