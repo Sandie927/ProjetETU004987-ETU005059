@@ -46,18 +46,18 @@
 | ✔ | Tâche | Qui | Statut | Remarque |
 |---|---|---|---|---|
 | [ ] | Dépôt Git créé et partagé avec l'enseignant | | À faire | |
-| [x] | Projet Flight MVC installé (`composer install`) et page d'accueil affichée | | À faire | |
-| [x] | Structure MVC en place (`controllers`, `models`, `views`, `config`) | | À faire | |
+| [x] | Projet Flight MVC installé (`composer install`) et page d'accueil affichée |ETU004987 | fait | |
+| [x] | Structure MVC en place (`controllers`, `models`, `views`, `config`) |ETU004987 | À faire | |
 | [ ] | Connexion à la base configurée et testée | | À faire | |
-| [ ] | Répartition des tâches entre les deux membres du binôme | | À faire | |
+| [x] | Répartition des tâches entre les deux membres du binôme | | fait | |
 | [ ] | Lecture complète du sujet et liste des questions au besoin | | À faire | |
 
 ## 1. Conception de la base de données
 
 | ✔ | Tâche | Qui | Statut | Remarque |
 |---|---|---|---|---|
-| [ ] | Règles de gestion listées (livreur change de moto d'un jour à l'autre, jamais en cours de tournée) | | À faire | |
-| [ ] | Modèle conceptuel de données (MCD) dessiné | | À faire | |
+| [x] | Règles de gestion listées (livreur change de moto d'un jour à l'autre, jamais en cours de tournée) |ETU004987 | fait | |
+| [x] | Modèle conceptuel de données (MCD) dessiné |ETU004987 | fait | |
 | [ ] | Modèle logique de données (MLD) rédigé | | À faire | |
 | [ ] | Tables de référence : motos, livreurs, dépôts, zones de livraison | | À faire | |
 | [ ] | Distance en km définie par couple (dépôt de départ, zone de livraison) | | À faire | |
