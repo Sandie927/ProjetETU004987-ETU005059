@@ -15,12 +15,12 @@
 
 | Champ | Valeur |
 |---|---|
-| Étudiant 1 : SAFIDINOMENIAINA Alexandria Jeanine De Rauzier | |
-| Étudiant 1 : ETU004987 | |
-| Étudiant 1 : sandi927 | |
-| Étudiant 2 : VETSO NAFINDRA Iderana | |
-| Étudiant 2 : ETU005059 | |
-| Étudiant 2 : Nafindra18 | |
+| Étudiant 1 :  |SAFIDINOMENIAINA Alexandria Jeanine De Rauzier |
+| Étudiant 1 :  | ETU004987|
+| Étudiant 1 :  |sandi927 |
+| Étudiant 2 :  |VETSO NAFINDRA Iderana |
+| Étudiant 2 :  | ETU005059|
+| Étudiant 2 :  | Nafindra18|
 | SGBD choisi (MySQL ou PostgreSQL) |MySQL |
 | Lien du dépôt Git |https://github.com/Sandie927/ProjetETU004987-ETU005059.git |
 | Date de dernière mise à jour | |
